@@ -1,0 +1,48 @@
+# Raw and processed datasets
+data/RAVDESS/
+data/processed/
+
+# Model checkpoints and generated outputs
+checkpoints/*
+outputs/*
+!checkpoints/.gitkeep
+!outputs/.gitkeep
+
+# Large media and generated feature files
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.flac
+*.mp3
+*.jpg
+*.jpeg
+*.png
+
+# Keep placeholder files for empty project directories
+!data/.gitkeep
+!checkpoints/.gitkeep
+!outputs/.gitkeep
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
